@@ -4,7 +4,7 @@ Automatically displays the opponent's nickname in a toast notification when a 1v
 
 ## Screenshots
 
-![Notification](assets/screenshots/notification.png)
+![Notification](https://raw.githubusercontent.com/antigrid/openfront-1v1-opponent-toast/main/assets/screenshots/notification.png)
 
 ## Features
 
@@ -15,18 +15,7 @@ Automatically displays the opponent's nickname in a toast notification when a 1v
 
 ## Install
 
-### From Greasy Fork (recommended)
-
-Install from Greasy Fork (if available) to receive automatic updates.
-
-### Manual install (developer)
-
-1. Install a userscript manager:
-   - [Tampermonkey](https://www.tampermonkey.net/) (Chrome/Edge/Safari)
-   - [Violentmonkey](https://violentmonkey.github.io/) (Firefox/Chrome)
-2. Click on the script file:
-   - `opentfront-1v1-opponent-toast.user.js`
-3. Confirm the installation in your userscript manager.
+Install a userscript manager such as Tampermonkey or Violentmonkey. On the [Greasy Fork listing](https://greasyfork.org/en/scripts/564815-openfront-io-1v1-opponent-toast), click **Install this script** and confirm in your manager.
 
 ## Supported sites
 
